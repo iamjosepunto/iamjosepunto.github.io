@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
@@ -13,7 +13,7 @@
       content="Jose — Ingeniero Industrial y Analista Programador .NET Senior Full Stack con más de 10 años de experiencia. Industrial Engineer and Senior Full Stack .NET Developer with over 10 years of experience. Portfolio y currículum."
     />
 
-    <meta name="author" content="Jose Punto" />
+    <meta name="author" content="iamjosepunto.github.io" />
     <meta name="robots" content="index, follow" />
 
     <link rel="canonical" href="https://iamjosepunto.github.io/" />
@@ -39,32 +39,44 @@
     />
     <meta name="twitter:image" content="https://iamjosepunto.github.io/FotoJosePunto.jpg" />
 
-    <!-- Structured data: Person + sameAs -->
+    <!-- Structured data: WebSite (el dominio) + Person (el autor), enlazados por @id -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Jose Punto",
-        "url": "https://iamjosepunto.github.io/",
-        "image": "https://iamjosepunto.github.io/FotoJosePunto.jpg",
-        "jobTitle": "Senior Full Stack .NET Developer",
-        "email": "mailto:iamjosepunto@gmail.com",
-        "sameAs": [
-          "https://linkedin.com/in/iamjosepunto",
-          "https://github.com/iamjosepunto",
-          "https://gitlab.com/iamjosepunto/iamjosepunto",
-          "https://dev.to/iamjosepunto",
-          "https://stackoverflow.com/users/32871984/iamjosepunto",
-          "https://codepen.io/iamjosepunto",
-          "https://wellfound.com/u/iamjosepunto",
-          "https://arc.dev/@iamjosepunto",
-          "https://about.me/iamjosepunto",
-          "https://gravatar.com/iamjosepunto",
-          "https://iamjosepunto.medium.com/",
-          "https://iamjosepunto.hashnode.dev/",
-          "https://linktr.ee/iamjosepunto",
-          "https://www.xing.com/profile/Jose_Punto",
-          "https://www.tecnoempleo.com/jose-punto.mpt"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://iamjosepunto.github.io/#website",
+            "name": "iamjosepunto.github.io",
+            "url": "https://iamjosepunto.github.io/",
+            "author": { "@id": "https://iamjosepunto.github.io/#person" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://iamjosepunto.github.io/#person",
+            "name": "Jose Punto",
+            "url": "https://iamjosepunto.github.io/",
+            "image": "https://iamjosepunto.github.io/FotoJosePunto.jpg",
+            "jobTitle": "Senior Full Stack .NET Developer",
+            "email": "mailto:iamjosepunto@gmail.com",
+            "sameAs": [
+              "https://linkedin.com/in/iamjosepunto",
+              "https://github.com/iamjosepunto",
+              "https://gitlab.com/iamjosepunto/iamjosepunto",
+              "https://dev.to/iamjosepunto",
+              "https://stackoverflow.com/users/32871984/iamjosepunto",
+              "https://codepen.io/iamjosepunto",
+              "https://wellfound.com/u/iamjosepunto",
+              "https://arc.dev/@iamjosepunto",
+              "https://about.me/iamjosepunto",
+              "https://gravatar.com/iamjosepunto",
+              "https://iamjosepunto.medium.com/",
+              "https://iamjosepunto.hashnode.dev/",
+              "https://linktr.ee/iamjosepunto",
+              "https://www.xing.com/profile/Jose_Punto",
+              "https://www.tecnoempleo.com/jose-punto.mpt"
+            ]
+          }
         ]
       }
     </script>
