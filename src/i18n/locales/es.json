@@ -525,6 +525,8 @@
     "durationDev": "Todavía en desarrollo",
     "proyectos": {
       "e100_p100": "Portfolio Personal",
+      "e100_p101": "App Place Catalog (Android app)",
+      "e100_p102": "ProyectoEspaña.dev",
       "e011_p006": "Gestión de Calibraciones",
       "e011_p005": "Aplicación Mobile de Inspección",
       "e010_p004": "Certificación de Pilotos de Dron",
@@ -542,10 +544,47 @@
         "responsabilidades": "Diseño de la interfaz, desarrollo de los componentes, configuración del sistema de internacionalización y automatización del despliegue continuo.",
         "tecnologias": "React, Vite, TailwindCSS, TypeScript, GitHub y GitHub Actions.",
         "resultado": "Portfolio web moderno, responsive y con despliegue automatizado, utilizado como carta de presentación profesional.",
+        "imagenAlt": "Captura de la página principal del portfolio personal",
         "aptitudes": [
           "TypeScript",
           "Vite",
           "React.js",
+          "Tailwind CSS",
+          "GitHub"
+        ]
+      },
+      "e100_p101_t001": {
+        "title": "App Place Catalog (Android app)",
+        "duration": "Todavía en desarrollo",
+        "resumen": "Aplicación Android que funciona como catálogo de utilidades propias: idiomas, juegos y contacto social.",
+        "objetivo": "Reunir en una sola aplicación varias utilidades propias, para que el usuario las descubra y las use sin instalarlas por separado.",
+        "funcionalidades": "Catálogo navegable con ficha por aplicación, tutoriales de uso y utilidades de aprendizaje de idiomas, juegos y contacto social.",
+        "responsabilidades": "Diseño de la aplicación, desarrollo del catálogo y de cada utilidad incluida, y de la web pública que la presenta.",
+        "tecnologias": "C#, .NET 9, Unity 6 y Android Studio. Web de presentación con React, TypeScript, Vite y Tailwind CSS.",
+        "resultado": "Aplicación en desarrollo continuo desde 2022, con catálogo propio en crecimiento y web pública en ap3c.app.",
+        "imagenAlt": "Captura de la web de presentación de App Place Catalog",
+        "aptitudes": [
+          "C#",
+          ".NET",
+          "Unity",
+          "Android Studio",
+          "React"
+        ]
+      },
+      "e100_p102_t001": {
+        "title": "ProyectoEspaña.dev",
+        "duration": "Todavía en desarrollo",
+        "resumen": "Plataforma de campañas de financiación colectiva para dotar de medios técnicos a quienes informan desde el terreno.",
+        "objetivo": "Equipar a personas con audiencia propia para que puedan documentar lo que ocurre en territorio español y contarlo al mundo.",
+        "funcionalidades": "Navegación por secciones (introducción, campañas activas y contacto) y sitio bilingüe en español e inglés.",
+        "responsabilidades": "Definición de la iniciativa, diseño del sitio, desarrollo de los componentes y configuración del dominio propio.",
+        "tecnologias": "React, TypeScript, Vite y Tailwind CSS.",
+        "resultado": "Iniciativa privada en marcha desde septiembre de 2026, con sitio público bilingüe y dominio propio.",
+        "imagenAlt": "Captura de la página principal de ProyectoEspaña.dev",
+        "aptitudes": [
+          "TypeScript",
+          "React.js",
+          "Vite",
           "Tailwind CSS",
           "GitHub"
         ]

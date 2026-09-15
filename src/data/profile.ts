@@ -1,8 +1,10 @@
-export type TaskRef = {
+﻿export type TaskRef = {
   code: string;
   key: string;
   dates: string;
   url?: string;
+  // Nombre del archivo dentro de public/capturas/. Si falta, la tarea no muestra imagen.
+  imagen?: string;
 };
 
 export type ProjectGroup = {
@@ -85,10 +87,45 @@ export const PROJECT_GROUPS: ProjectGroup[] = [
         "code": "E100 - P100 - T001",
         "key": "e100_p100_t001",
         "dates": "may. 2026 - actualidad",
-        "url": "https://iamjosepunto.github.io"
+        "url": "https://iamjosepunto.github.io",
+        "imagen": "pantallazo-portfolio-personal.webp"
       }
     ],
     "dates": "may. 2026 - actualidad"
+  },
+  {
+    "empresa": "E100",
+    "empresaName": "Proyecto Personal",
+    "proyecto": "P101",
+    "tipo": "personal",
+    "proyectoKey": "e100_p101",
+    "tasks": [
+      {
+        "code": "E100 - P101 - T001",
+        "key": "e100_p101_t001",
+        "dates": "nov. 2022 - actualidad",
+        "url": "https://ap3c.app",
+        "imagen": "pantallazo-app-place-catalog.webp"
+      }
+    ],
+    "dates": "nov. 2022 - actualidad"
+  },
+  {
+    "empresa": "E100",
+    "empresaName": "Proyecto Personal",
+    "proyecto": "P102",
+    "tipo": "personal",
+    "proyectoKey": "e100_p102",
+    "tasks": [
+      {
+        "code": "E100 - P102 - T001",
+        "key": "e100_p102_t001",
+        "dates": "sept. 2026 - actualidad",
+        "url": "https://proyectoespaña.dev",
+        "imagen": "pantallazo-proyecto-espana.webp"
+      }
+    ],
+    "dates": "sept. 2026 - actualidad"
   },
   {
     "empresa": "E011",

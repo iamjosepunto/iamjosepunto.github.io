@@ -254,6 +254,34 @@ const ProjectsBlock = ({ groups }: { groups: ProjectGroup[] }) => {
                   </a>
                 )}
 
+                {/* Captura dentro de un marco de navegador. Abre el sitio en otra
+                    pestana, igual que el enlace de arriba. */}
+                {task.url && task.imagen && (
+                  <a
+                    href={task.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="block mb-6 rounded-xl overflow-hidden border border-slate-700 hover:border-blue-500 transition"
+                  >
+                    <div className="flex items-center gap-2.5 px-3 py-2 bg-slate-800 border-b border-slate-700">
+                      <span aria-hidden="true" className="flex gap-1.5 shrink-0">
+                        <span className="w-2 h-2 rounded-full bg-slate-600" />
+                        <span className="w-2 h-2 rounded-full bg-slate-600" />
+                        <span className="w-2 h-2 rounded-full bg-slate-600" />
+                      </span>
+                      <span className="flex-1 min-w-0 truncate rounded-full bg-slate-900 border border-slate-700 px-3 py-0.5 font-mono text-xs text-blue-400">
+                        {task.url.replace(/^https?:\/\//, "")}
+                      </span>
+                    </div>
+                    <img
+                      src={`/capturas/${task.imagen}`}
+                      alt={t(`${taskBase}.imagenAlt`)}
+                      loading="lazy"
+                      className="block w-full h-auto"
+                    />
+                  </a>
+                )}
+
                 <div className="flex flex-col gap-5">
                   <Block label={t("projects.labels.resumen")} text={t(`${taskBase}.resumen`)} />
                   <Block label={t("projects.labels.objetivo")} text={t(`${taskBase}.objetivo`)} />
