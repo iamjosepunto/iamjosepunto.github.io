@@ -527,6 +527,7 @@
       "e100_p100": "Personal Portfolio",
       "e100_p101": "App Place Catalog (Android app)",
       "e100_p102": "ProyectoEspaña.dev",
+      "e100_p103": "Tajo Pages (new web comics)",
       "e011_p006": "Calibration Management",
       "e011_p005": "Mobile Inspection App",
       "e010_p004": "Drone Pilot Certification",
@@ -587,6 +588,24 @@
           "Vite",
           "Tailwind CSS",
           "GitHub"
+        ]
+      },
+      "e100_p103_t001": {
+        "title": "Tajo Pages (new web comics)",
+        "duration": "Still in development",
+        "resumen": "Site for a comic book brand born in Toledo, with its own panel reader and a catalogue organised by sagas.",
+        "objetivo": "Publish and read comics directly in the browser, without depending on third-party platforms.",
+        "funcionalidades": "Panel reader with a chapter index, full screen and keyboard navigation. Catalogue by sagas and a bilingual site.",
+        "responsabilidades": "Design and implementation of the site and the reader, plus a Vite plugin that prerenders one page per route and language.",
+        "tecnologias": "React, TypeScript, Vite and Tailwind CSS. Custom prerendering with canonical, hreflang, sitemap.xml and 404, on GitHub Pages.",
+        "resultado": "Public site at tajo.page with its own domain, indexable route by route and with the first comic of the TOLETUM saga ready.",
+        "imagenAlt": "Screenshot of the cover of the first Tajo Pages comic",
+        "aptitudes": [
+          "TypeScript",
+          "React.js",
+          "Vite",
+          "Tailwind CSS",
+          "SEO"
         ]
       },
       "e011_p006_t010": {

@@ -527,6 +527,7 @@
       "e100_p100": "Portfolio Personal",
       "e100_p101": "App Place Catalog (Android app)",
       "e100_p102": "ProyectoEspaña.dev",
+      "e100_p103": "Tajo Pages (nuevos cómics web)",
       "e011_p006": "Gestión de Calibraciones",
       "e011_p005": "Aplicación Mobile de Inspección",
       "e010_p004": "Certificación de Pilotos de Dron",
@@ -587,6 +588,24 @@
           "Vite",
           "Tailwind CSS",
           "GitHub"
+        ]
+      },
+      "e100_p103_t001": {
+        "title": "Tajo Pages (nuevos cómics web)",
+        "duration": "Todavía en desarrollo",
+        "resumen": "Sitio de una marca de cómics nacida en Toledo, con lector propio de viñetas y catálogo por sagas.",
+        "objetivo": "Publicar y leer cómics directamente en el navegador, sin depender de plataformas de terceros.",
+        "funcionalidades": "Lector de viñetas con índice de capítulos, pantalla completa y avance con el teclado. Catálogo por sagas y sitio bilingüe.",
+        "responsabilidades": "Diseño e implementación del sitio y del lector, y desarrollo de un plugin de Vite que prerrenderiza una página por ruta e idioma.",
+        "tecnologias": "React, TypeScript, Vite y Tailwind CSS. Prerrenderizado propio con canonical, hreflang, sitemap.xml y 404, sobre GitHub Pages.",
+        "resultado": "Sitio público en tajo.page con dominio propio, indexable ruta a ruta y con el primer cómic de la saga TOLETUM preparado.",
+        "imagenAlt": "Captura de la portada del primer cómic de Tajo Pages",
+        "aptitudes": [
+          "TypeScript",
+          "React.js",
+          "Vite",
+          "Tailwind CSS",
+          "SEO"
         ]
       },
       "e011_p006_t010": {

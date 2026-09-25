@@ -128,6 +128,23 @@ export const PROJECT_GROUPS: ProjectGroup[] = [
     "dates": "sept. 2026 - actualidad"
   },
   {
+    "empresa": "E100",
+    "empresaName": "Proyecto Personal",
+    "proyecto": "P103",
+    "tipo": "personal",
+    "proyectoKey": "e100_p103",
+    "tasks": [
+      {
+        "code": "E100 - P103 - T001",
+        "key": "e100_p103_t001",
+        "dates": "sept. 2026 - actualidad",
+        "url": "https://tajo.page",
+        "imagen": "pantallazo-tajo-pages.webp"
+      }
+    ],
+    "dates": "sept. 2026 - actualidad"
+  },
+  {
     "empresa": "E011",
     "empresaName": "Grupo de Empresas Tecnológicas",
     "proyecto": "P006",
