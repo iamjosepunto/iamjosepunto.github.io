@@ -527,7 +527,6 @@
     "proyectos": {
       "e100_p100": "Personal Portfolio",
       "e100_p101": "App Place Catalog (Android app)",
-      "e100_p102": "ProyectoEspaña.dev",
       "e100_p103": "Tajo Pages (new web comics)",
       "e011_p006": "Calibration Management",
       "e011_p005": "Mobile Inspection App",
@@ -571,24 +570,6 @@
           "Unity",
           "Android Studio",
           "React"
-        ]
-      },
-      "e100_p102_t001": {
-        "title": "ProyectoEspaña.dev",
-        "duration": "Still in development",
-        "resumen": "Crowdfunding campaign platform that provides technical equipment to people who report from the field.",
-        "objetivo": "Equip people with their own audience so they can document what happens on Spanish soil and tell the world about it.",
-        "funcionalidades": "Section-based navigation (introduction, active campaigns and contact) and a bilingual Spanish and English site.",
-        "responsabilidades": "Definition of the initiative, site design, component development and configuration of its own domain.",
-        "tecnologias": "React, TypeScript, Vite and Tailwind CSS.",
-        "resultado": "Private initiative running since September 2026, with a public bilingual site and its own domain.",
-        "imagenAlt": "Screenshot of the ProyectoEspaña.dev home page",
-        "aptitudes": [
-          "TypeScript",
-          "React.js",
-          "Vite",
-          "Tailwind CSS",
-          "GitHub"
         ]
       },
       "e100_p103_t001": {

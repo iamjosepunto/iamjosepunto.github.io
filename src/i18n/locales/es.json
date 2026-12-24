@@ -527,7 +527,6 @@
     "proyectos": {
       "e100_p100": "Portfolio Personal",
       "e100_p101": "App Place Catalog (Android app)",
-      "e100_p102": "ProyectoEspaña.dev",
       "e100_p103": "Tajo Pages (nuevos cómics web)",
       "e011_p006": "Gestión de Calibraciones",
       "e011_p005": "Aplicación Mobile de Inspección",
@@ -571,24 +570,6 @@
           "Unity",
           "Android Studio",
           "React"
-        ]
-      },
-      "e100_p102_t001": {
-        "title": "ProyectoEspaña.dev",
-        "duration": "Todavía en desarrollo",
-        "resumen": "Plataforma de campañas de financiación colectiva para dotar de medios técnicos a quienes informan desde el terreno.",
-        "objetivo": "Equipar a personas con audiencia propia para que puedan documentar lo que ocurre en territorio español y contarlo al mundo.",
-        "funcionalidades": "Navegación por secciones (introducción, campañas activas y contacto) y sitio bilingüe en español e inglés.",
-        "responsabilidades": "Definición de la iniciativa, diseño del sitio, desarrollo de los componentes y configuración del dominio propio.",
-        "tecnologias": "React, TypeScript, Vite y Tailwind CSS.",
-        "resultado": "Iniciativa privada en marcha desde septiembre de 2026, con sitio público bilingüe y dominio propio.",
-        "imagenAlt": "Captura de la página principal de ProyectoEspaña.dev",
-        "aptitudes": [
-          "TypeScript",
-          "React.js",
-          "Vite",
-          "Tailwind CSS",
-          "GitHub"
         ]
       },
       "e100_p103_t001": {

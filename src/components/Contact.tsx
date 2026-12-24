@@ -659,13 +659,6 @@ const Contact = () => {
                   {[
                     {
                       platform: "Medium",
-                      marker: "[w38-26]",
-                      title:
-                        "Cuatro catástrofes y una cámara que no estaba allí",
-                      url: "https://medium.com/@iamjosepunto/cuatro-cat%C3%A1strofes-y-una-c%C3%A1mara-que-no-estaba-all%C3%AD-8bc260919039",
-                    },
-                    {
-                      platform: "Medium",
                       marker: "[w34-26]",
                       title:
                         "Your accordion is probably hiding your best content from Google",

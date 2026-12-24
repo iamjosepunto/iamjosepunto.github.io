@@ -113,23 +113,6 @@ export const PROJECT_GROUPS: ProjectGroup[] = [
   {
     "empresa": "E100",
     "empresaName": "Proyecto Personal",
-    "proyecto": "P102",
-    "tipo": "personal",
-    "proyectoKey": "e100_p102",
-    "tasks": [
-      {
-        "code": "E100 - P102 - T001",
-        "key": "e100_p102_t001",
-        "dates": "sept. 2026 - actualidad",
-        "url": "https://proyectoespaña.dev",
-        "imagen": "pantallazo-proyecto-espana.webp"
-      }
-    ],
-    "dates": "sept. 2026 - actualidad"
-  },
-  {
-    "empresa": "E100",
-    "empresaName": "Proyecto Personal",
     "proyecto": "P103",
     "tipo": "personal",
     "proyectoKey": "e100_p103",
