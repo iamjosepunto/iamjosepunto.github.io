@@ -13,6 +13,19 @@ body {
   margin: 0;
 }
 
+/* En ordenador, la pagina de inicio (sin secciones abiertas) se ve sin barra vertical:
+   si a la ventana le falta alto, se estrecha el hueco entre secciones, nunca su tamano.
+   En ventanas aun mas bajas se sigue pudiendo bajar con la rueda del raton. */
+@media (min-width: 768px) {
+  .fila-seccion {
+    padding-block: clamp(0px, calc((100vh - 928px) / 22 + 4px), 4px);
+  }
+
+  html[data-inicio] {
+    scrollbar-width: none;
+  }
+}
+
 @keyframes blinkSoft {
   0%, 100% {
     opacity: 1;

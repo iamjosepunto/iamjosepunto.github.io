@@ -1,21 +1,25 @@
 ﻿import { useTranslation } from "react-i18next";
 import { useState } from "react";
 import { useAccordion } from "./AccordionContext";
+import { esClicNormal, rutaDe } from "../rutas";
+import type { Idioma } from "../rutas";
 
 const Nav = () => {
   const { t, i18n } = useTranslation();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const { openId, toggle } = useAccordion();
+  const { openId, idioma, toggle, cambiarIdioma } = useAccordion();
 
-  const changeLanguage = (language: "es" | "en") => {
-    i18n.changeLanguage(language);
-    document.documentElement.lang = language;
-    localStorage.setItem("language", language);
-  };
-
-  const closeMenu = () => {
-    setMobileMenuOpen(false);
-  };
+  // Enlace a la misma seccion en el otro idioma.
+  const enlaceIdioma = (destino: Idioma) => ({
+    href: rutaDe(destino, openId),
+    hrefLang: destino,
+    onClick: (e: React.MouseEvent) => {
+      if (!esClicNormal(e)) return;
+      e.preventDefault();
+      cambiarIdioma(destino);
+      setMobileMenuOpen(false);
+    },
+  });
 
   // Alterna la seccion: si esta cerrada la abre y la centra en pantalla; si esta
   // abierta la cierra. Al abrir, espera a que la animacion de expansion termine antes
@@ -57,8 +61,9 @@ const Nav = () => {
 
   const NavLink = ({ id, label }: { id: string; label: string }) => (
     <a
-      href={`#${id}`}
+      href={rutaDe(idioma, id)}
       onClick={(e) => {
+        if (!esClicNormal(e)) return;
         e.preventDefault();
         goToSection(id);
       }}
@@ -104,8 +109,8 @@ const Nav = () => {
         {/* Desktop controls */}
         <div className="hidden md:flex items-center gap-4">
           <div className="text-base flex items-center">
-            <button
-              onClick={() => changeLanguage("en")}
+            <a
+              {...enlaceIdioma("en")}
               className={
                 i18n.language.startsWith("en")
                   ? "text-yellow-400 font-bold cursor-pointer flex items-center gap-2"
@@ -114,12 +119,12 @@ const Nav = () => {
             >
               <img src="/Bandera_En.jpg" alt="EN" className="w-6 h-4 object-cover rounded-sm" />
               EN
-            </button>
+            </a>
 
             <span className="mx-2 text-ivory">|</span>
 
-            <button
-              onClick={() => changeLanguage("es")}
+            <a
+              {...enlaceIdioma("es")}
               className={
                 i18n.language.startsWith("es")
                   ? "text-yellow-400 font-bold cursor-pointer flex items-center gap-2"
@@ -128,7 +133,7 @@ const Nav = () => {
             >
               ES
               <img src="/Bandera_Es.jpg" alt="ES" className="w-6 h-4 object-cover rounded-sm" />
-            </button>
+            </a>
           </div>
         </div>
 
@@ -151,11 +156,8 @@ const Nav = () => {
             ))}
 
             <div className="pt-2 border-t border-slate-800 flex items-center">
-              <button
-                onClick={() => {
-                  changeLanguage("en");
-                  closeMenu();
-                }}
+              <a
+                {...enlaceIdioma("en")}
                 className={
                   i18n.language.startsWith("en")
                     ? "text-yellow-400 font-bold mr-4 flex items-center gap-2"
@@ -164,13 +166,10 @@ const Nav = () => {
               >
                 <img src="/Bandera_En.jpg" alt="EN" className="w-6 h-4 object-cover rounded-sm" />
                 EN
-              </button>
+              </a>
 
-              <button
-                onClick={() => {
-                  changeLanguage("es");
-                  closeMenu();
-                }}
+              <a
+                {...enlaceIdioma("es")}
                 className={
                   i18n.language.startsWith("es")
                     ? "text-yellow-400 font-bold flex items-center gap-2"
@@ -179,7 +178,7 @@ const Nav = () => {
               >
                 ES
                 <img src="/Bandera_Es.jpg" alt="ES" className="w-6 h-4 object-cover rounded-sm" />
-              </button>
+              </a>
             </div>
           </div>
         </div>

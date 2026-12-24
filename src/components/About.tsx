@@ -1,9 +1,12 @@
 ﻿import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import CollapsibleSection from "./CollapsibleSection";
+import { useAccordion } from "./AccordionContext";
+import { esClicNormal, rutaDe } from "../rutas";
 
 const About = () => {
   const { t } = useTranslation();
+  const { idioma, open } = useAccordion();
   const [copied, setCopied] = useState(false);
 
   const copyEmail = async (email: string) => {
@@ -40,7 +43,7 @@ const About = () => {
     { label: data.labels.nationality, value: data.nationality },
     { label: data.labels.resident, value: data.resident },
     { label: data.labels.cv, value: data.cv, href: data.cv },
-    { label: data.labels.summaryCv, value: data.labels.summaryCvLink, href: "#downloads", internal: true },
+    { label: data.labels.summaryCv, value: data.labels.summaryCvLink, href: rutaDe(idioma, "downloads"), internal: true },
     { label: data.labels.contact, value: data.contact, blink: true },
     { label: data.labels.email, value: data.email, copy: true },
     { label: data.labels.availability, value: data.availability },
@@ -136,6 +139,11 @@ const About = () => {
             ) : row.internal && row.href ? (
               <a
                 href={row.href}
+                onClick={(e) => {
+                  if (!esClicNormal(e)) return;
+                  e.preventDefault();
+                  open("downloads");
+                }}
                 className="text-ivory hover:text-yellow-400 transition sm:w-72"
               >
                 {row.value}

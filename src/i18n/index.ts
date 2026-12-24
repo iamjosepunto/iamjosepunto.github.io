@@ -1,11 +1,10 @@
-import i18n from "i18next";
+﻿import i18n from "i18next";
 import { initReactI18next } from "react-i18next";
 
 import es from "./locales/es.json";
 import en from "./locales/en.json";
 
-const savedLanguage =
-  localStorage.getItem("language");
+import { leerRuta } from "../rutas";
 
 i18n
   .use(initReactI18next)
@@ -19,8 +18,8 @@ i18n
       },
     },
 
-    lng:
-      savedLanguage ?? "en",
+    // El idioma lo manda la direccion: /es/... o /en/...
+    lng: leerRuta().idioma,
 
     fallbackLng: "en",
 

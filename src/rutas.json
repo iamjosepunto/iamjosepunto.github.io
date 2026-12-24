@@ -1,0 +1,110 @@
+[
+  {
+    "id": "home",
+    "es": "inicio",
+    "en": "home",
+    "descripcion": {
+      "es": "Ingeniero Industrial y Analista Programador .NET Senior Full Stack con más de 10 años de experiencia. Portfolio y currículum.",
+      "en": "Industrial Engineer and Senior Full Stack .NET Developer with more than 10 years of experience. Portfolio and curriculum."
+    }
+  },
+  {
+    "id": "about",
+    "es": "acerca-de",
+    "en": "about",
+    "descripcion": {
+      "es": "Quién soy: de Ingeniero Industrial a Analista Programador .NET Senior Full Stack. Trayectoria, datos personales y forma de contacto.",
+      "en": "Who I am: from Industrial Engineer to Senior Full Stack .NET Developer. Career path, personal details and how to contact me."
+    }
+  },
+  {
+    "id": "availability",
+    "es": "disponibilidad",
+    "en": "availability",
+    "descripcion": {
+      "es": "Abierto a nuevas oportunidades profesionales en desarrollo backend y APIs, complementado con frontend.",
+      "en": "Open to new professional opportunities in backend development and APIs, complemented by frontend work."
+    }
+  },
+  {
+    "id": "experience",
+    "es": "experiencia",
+    "en": "experience",
+    "descripcion": {
+      "es": "Experiencia profesional como desarrollador .NET Full Stack e Ingeniero Industrial: empresas, puestos, fechas y tareas realizadas.",
+      "en": "Professional experience as a Full Stack .NET developer and Industrial Engineer: companies, positions, dates and tasks."
+    }
+  },
+  {
+    "id": "projects",
+    "es": "portfolio",
+    "en": "portfolio",
+    "descripcion": {
+      "es": "Proyectos personales y para terceros: aplicaciones web, APIs REST y aplicaciones móviles con .NET, React, Unity y MongoDB.",
+      "en": "Personal and third-party projects: web applications, REST APIs and mobile apps with .NET, React, Unity and MongoDB."
+    }
+  },
+  {
+    "id": "education",
+    "es": "educacion",
+    "en": "education",
+    "descripcion": {
+      "es": "Ingeniería Industrial en la Universidad Alfonso X el Sabio (UAX), Escuela Politécnica Superior.",
+      "en": "Industrial Engineering degree at Universidad Alfonso X el Sabio (UAX), Higher Polytechnic School."
+    }
+  },
+  {
+    "id": "languages",
+    "es": "idiomas",
+    "en": "languages",
+    "descripcion": {
+      "es": "Idiomas: español nativo o bilingüe e inglés con competencia profesional completa (B2).",
+      "en": "Languages: native or bilingual Spanish and English with full professional proficiency (B2)."
+    }
+  },
+  {
+    "id": "skills",
+    "es": "habilidades",
+    "en": "skills",
+    "descripcion": {
+      "es": "Aptitudes técnicas por nivel: C#, .NET, ASP.NET Core, React, TypeScript, SQL, MongoDB, Docker, Azure, Unity e inteligencia artificial.",
+      "en": "Technical skills by level: C#, .NET, ASP.NET Core, React, TypeScript, SQL, MongoDB, Docker, Azure, Unity and artificial intelligence."
+    }
+  },
+  {
+    "id": "lab",
+    "es": "laboratorio",
+    "en": "lab",
+    "descripcion": {
+      "es": "Laboratorio: desarrollo asistido por IA, arquitectura de software, automatización, experimentos con Unity y utilidades PowerShell.",
+      "en": "Lab: AI assisted development, software architecture, automation, Unity experiments and PowerShell utilities."
+    }
+  },
+  {
+    "id": "downloads",
+    "es": "descargas",
+    "en": "downloads",
+    "descripcion": {
+      "es": "Descarga mi currículum resumido y bilingüe, en español e inglés, en PDF.",
+      "en": "Download my bilingual summary curriculum, in English and Spanish, as a PDF."
+    }
+  },
+  {
+    "id": "location",
+    "es": "ubicacion",
+    "en": "location",
+    "descripcion": {
+      "es": "Vivo en Toledo, España (Europa).",
+      "en": "I live in Toledo, Spain (Europe)."
+    }
+  },
+  {
+    "id": "contact",
+    "es": "contacto",
+    "en": "contact",
+    "descripcion": {
+      "es": "Formas de contacto: email, LinkedIn, GitHub, repositorios, comunidades de desarrolladores y perfiles públicos.",
+      "en": "Ways to contact me: email, LinkedIn, GitHub, repositories, developer communities and public profiles."
+    }
+  }
+]

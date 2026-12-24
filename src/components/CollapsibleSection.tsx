@@ -1,5 +1,6 @@
-﻿import { useRef } from "react";
+﻿import { useRef, useState } from "react";
 import { useAccordion } from "./AccordionContext";
+import { esClicNormal, rutaDe } from "../rutas";
 
 type CollapsibleSectionProps = {
   id: string;
@@ -8,11 +9,15 @@ type CollapsibleSectionProps = {
 };
 
 // Seccion colapsable conectada al acordeon global (solo una abierta a la vez).
-// El contenido permanece SIEMPRE en el DOM (grid-rows) para no perder SEO; solo se
-// oculta visualmente al estar cerrada.
+// El titulo es un enlace a la pagina de la seccion. El contenido solo esta en su propia
+// pagina, para que cada direccion tenga un contenido distinto; una vez abierta se conserva,
+// asi se anima al cerrarse y no pierde lo que se hubiera seleccionado dentro.
 const CollapsibleSection = ({ id, title, children }: CollapsibleSectionProps) => {
-  const { openId, toggle } = useAccordion();
+  const { openId, idioma, toggle } = useAccordion();
   const isOpen = openId === id;
+  const [visitada, setVisitada] = useState(isOpen);
+  if (isOpen && !visitada) setVisitada(true);
+
   const rootRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
 
@@ -23,7 +28,10 @@ const CollapsibleSection = ({ id, title, children }: CollapsibleSectionProps) =>
 
   // Alterna la seccion. Si se abre, espera a que termine la animacion de expansion y
   // centra la seccion verticalmente en la pantalla (mismo efecto que el menu superior).
-  const handleToggle = () => {
+  const handleToggle = (e: React.MouseEvent) => {
+    if (!esClicNormal(e)) return;
+    e.preventDefault();
+
     const willOpen = openId !== id;
     toggle(id);
 
@@ -57,11 +65,11 @@ const CollapsibleSection = ({ id, title, children }: CollapsibleSectionProps) =>
     <div ref={rootRef}>
       <div className="w-screen relative left-1/2 -translate-x-1/2 border-t border-ivory" />
 
-      <button
-        type="button"
+      <a
+        href={rutaDe(idioma, isOpen ? null : id)}
         onClick={handleToggle}
         aria-expanded={isOpen}
-        className="flex w-fit items-center justify-start gap-3 py-1 cursor-pointer bg-transparent border-0"
+        className="flex w-fit items-center justify-start gap-3 py-1 fila-seccion cursor-pointer bg-transparent border-0"
       >
         <span className="w-10 shrink-0 text-3xl text-center">{emoji}</span>
 
@@ -81,14 +89,14 @@ const CollapsibleSection = ({ id, title, children }: CollapsibleSectionProps) =>
         >
           <path d="M6 9l6 6 6-6" />
         </svg>
-      </button>
+      </a>
 
       <div
         ref={contentRef}
         data-collapsible-content
         className={`grid transition-all duration-300 ${isOpen ? "grid-rows-[1fr] opacity-100 mt-6" : "grid-rows-[0fr] opacity-0"}`}
       >
-        <div className="overflow-hidden">{children}</div>
+        <div className="overflow-hidden">{visitada && children}</div>
       </div>
     </div>
   );
