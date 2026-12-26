@@ -1,5 +1,5 @@
 ﻿{
-  "meta": { "title": "Jose . | Analista Programador .NET Senior Full Stack e Ingeniero Industrial" },
+  "meta": { "title": "Jose . | Analista Programador .NET Senior Full Stack", "titleSection": "Jose . | .NET Senior Full Stack" },
   "nav": {
     "projects": "Portfolio",
     "lab": "Laboratorio",
@@ -47,7 +47,7 @@
       "birth": "Nov. 1981",
       "nationality": "Española",
       "resident": "Toledo, España (Europa)",
-      "cv": "https://iamjosepunto.github.io",
+      "cv": "https://iamjosepunto.dev",
       "email": "iamjosepunto@gmail.com",
       "contact": "Preferiblemente por email",
       "availability": "Trabajando, abierto a un cambio",

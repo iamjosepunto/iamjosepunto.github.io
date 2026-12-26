@@ -1,6 +1,6 @@
 ﻿import { createContext, useContext, useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { escribirRuta, leerRuta, rutaDe } from "../rutas";
+import { DOMINIO, escribirRuta, leerRuta, rutaDe } from "../rutas";
 import type { Idioma, Ruta } from "../rutas";
 
 type AccordionContextType = {
@@ -78,11 +78,11 @@ export const AccordionProvider = ({
     document.documentElement.lang = idioma;
     document.documentElement.toggleAttribute("data-inicio", !openId);
     document.title = openId
-      ? `${t(`nav.${openId}`)} | ${t("meta.title")}`
+      ? `${t(`nav.${openId}`)} | ${t("meta.titleSection")}`
       : t("meta.title");
     document
       .querySelector('link[rel="canonical"]')
-      ?.setAttribute("href", "https://iamjosepunto.github.io" + rutaDe(idioma, openId));
+      ?.setAttribute("href", DOMINIO + rutaDe(idioma, openId));
   }, [idioma, openId, t]);
 
   return (

@@ -3,6 +3,16 @@
 export type Idioma = "es" | "en";
 export type Ruta = { idioma: Idioma; id: string | null };
 
+// Direccion de la web. Tiene que coincidir con DOMINIO de vite.config.ts.
+export const DOMINIO = "https://iamjosepunto.dev";
+
+// Al compilar no hay navegador: la pagina que se esta escribiendo la dice servidor.tsx.
+const EN_NAVEGADOR = typeof window !== "undefined";
+let rutaAlCompilar: Ruta = { idioma: "en", id: null };
+export const fijarRutaAlCompilar = (ruta: Ruta) => {
+  rutaAlCompilar = ruta;
+};
+
 // Direccion de una seccion en un idioma. Sin seccion abierta, la de la pagina de inicio.
 // Acaba en barra, como la carpeta que sirve GitHub Pages: sin ella habria un salto de mas.
 export const rutaDe = (idioma: Idioma, id: string | null) => {
@@ -16,6 +26,8 @@ const idiomaGuardado = (): Idioma =>
 // Idioma y seccion que corresponden a la direccion del navegador. En la raiz manda el
 // idioma guardado; una direccion que no existe lleva a la pagina de inicio.
 export const leerRuta = (): Ruta => {
+  if (!EN_NAVEGADOR) return rutaAlCompilar;
+
   const [idioma, slug] = window.location.pathname.split("/").filter(Boolean);
 
   if (idioma !== "es" && idioma !== "en") {

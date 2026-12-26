@@ -1,5 +1,5 @@
 ﻿{
-  "meta": { "title": "Jose . | Senior Full Stack .NET Developer & Industrial Engineer" },
+  "meta": { "title": "Jose . | Senior Full Stack .NET Developer", "titleSection": "Jose . | Senior Full Stack .NET" },
   "nav": {
     "projects": "Portfolio",
     "lab": "Lab",
@@ -47,7 +47,7 @@
       "birth": "Nov. 1981",
       "nationality": "Spanish",
       "resident": "Toledo, Spain (Europe)",
-      "cv": "https://iamjosepunto.github.io",
+      "cv": "https://iamjosepunto.dev",
       "email": "iamjosepunto@gmail.com",
       "contact": "Preferably by email",
       "availability": "Employed, open to a change",

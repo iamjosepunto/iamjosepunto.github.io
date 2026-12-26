@@ -51,7 +51,7 @@ export const PROFILE = {
     linktree: "https://linktr.ee/iamjosepunto",
     xing: "https://www.xing.com/profile/Jose_Punto",
     tecnoempleo: "https://www.tecnoempleo.com/jose-punto.mpt",
-    web: "https://iamjosepunto.github.io/",
+    web: "https://iamjosepunto.dev/",
   },
 };
 
@@ -87,7 +87,7 @@ export const PROJECT_GROUPS: ProjectGroup[] = [
         "code": "E100 - P100 - T001",
         "key": "e100_p100_t001",
         "dates": "may. 2026 - actualidad",
-        "url": "https://iamjosepunto.github.io",
+        "url": "https://iamjosepunto.dev",
         "imagen": "pantallazo-portfolio-personal.webp"
       }
     ],

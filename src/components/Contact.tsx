@@ -1054,7 +1054,7 @@ const Contact = () => {
                 Google + Bing + DuckDuckGo + Yahoo + Ecosia query:
                 <br />
                 <span className="font-mono">
-                  "iamjosepunto.github.io" -site:iamjosepunto.github.io
+                  "iamjosepunto.dev" -site:iamjosepunto.dev
                 </span>
                 <br />
                 [Si aparece una vez, está indexado, aunque en búsquedas posteriores no salga]

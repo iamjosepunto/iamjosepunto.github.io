@@ -6,27 +6,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="google-site-verification" content="KQJ4SbVYk6C7ZIp9Pig4LAgaG6ZQs9PFc6lpmcTmFEo" />
 
-    <title>Jose . | Senior Full Stack .NET Developer & Industrial Engineer</title>
+    <title>Jose . | Senior Full Stack .NET Developer</title>
 
     <meta
       name="description"
       content="Jose — Ingeniero Industrial y Analista Programador .NET Senior Full Stack con más de 10 años de experiencia. Industrial Engineer and Senior Full Stack .NET Developer with over 10 years of experience. Portfolio y currículum."
     />
 
-    <meta name="author" content="iamjosepunto.github.io" />
+    <meta name="author" content="iamjosepunto.dev" />
     <meta name="robots" content="index, follow" />
 
-    <link rel="canonical" href="https://iamjosepunto.github.io/" />
+    <link rel="canonical" href="https://iamjosepunto.dev/" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://iamjosepunto.github.io/" />
+    <meta property="og:url" content="https://iamjosepunto.dev/" />
     <meta property="og:title" content="Jose . | Curriculum | Portfolio" />
     <meta
       property="og:description"
       content="Ingeniero Industrial y Analista Programador .NET Senior Full Stack · Industrial Engineer and Senior Full Stack .NET Developer."
     />
-    <meta property="og:image" content="https://iamjosepunto.github.io/FotoJosePunto.jpg" />
+    <meta property="og:image" content="https://iamjosepunto.dev/FotoJosePunto.jpg" />
     <meta property="og:locale" content="es_ES" />
     <meta property="og:locale:alternate" content="en_US" />
 
@@ -37,7 +37,7 @@
       name="twitter:description"
       content="Ingeniero Industrial y Analista Programador .NET Senior Full Stack · Industrial Engineer and Senior Full Stack .NET Developer."
     />
-    <meta name="twitter:image" content="https://iamjosepunto.github.io/FotoJosePunto.jpg" />
+    <meta name="twitter:image" content="https://iamjosepunto.dev/FotoJosePunto.jpg" />
 
     <!-- Structured data: WebSite (el dominio) + Person (el autor), enlazados por @id -->
     <script type="application/ld+json">
@@ -46,17 +46,17 @@
         "@graph": [
           {
             "@type": "WebSite",
-            "@id": "https://iamjosepunto.github.io/#website",
-            "name": "iamjosepunto.github.io",
-            "url": "https://iamjosepunto.github.io/",
-            "author": { "@id": "https://iamjosepunto.github.io/#person" }
+            "@id": "https://iamjosepunto.dev/#website",
+            "name": "iamjosepunto.dev",
+            "url": "https://iamjosepunto.dev/",
+            "author": { "@id": "https://iamjosepunto.dev/#person" }
           },
           {
             "@type": "Person",
-            "@id": "https://iamjosepunto.github.io/#person",
+            "@id": "https://iamjosepunto.dev/#person",
             "name": "Jose Punto",
-            "url": "https://iamjosepunto.github.io/",
-            "image": "https://iamjosepunto.github.io/FotoJosePunto.jpg",
+            "url": "https://iamjosepunto.dev/",
+            "image": "https://iamjosepunto.dev/FotoJosePunto.jpg",
             "jobTitle": "Senior Full Stack .NET Developer",
             "email": "mailto:iamjosepunto@gmail.com",
             "sameAs": [
@@ -80,6 +80,33 @@
         ]
       }
     </script>
+
+    <!-- El contenido va escrito en la pagina. Con JavaScript no se ensena hasta que
+         arranca la web, para que se vea igual que siempre -->
+    <script>
+      document.documentElement.classList.add("arrancando");
+    </script>
+    <style>
+      .arrancando #root {
+        display: none;
+      }
+    </style>
+    <!-- Sin JavaScript no hay animaciones ni desplegables: se ensena todo abierto -->
+    <noscript>
+      <style>
+        #root [style*="opacity:0"] {
+          opacity: 1 !important;
+          transform: none !important;
+        }
+        #root [style*="z-index:9999"] {
+          display: none;
+        }
+        #root [aria-expanded] + .grid {
+          grid-template-rows: 1fr;
+          opacity: 1;
+        }
+      </style>
+    </noscript>
   </head>
   <body>
     <div id="root"></div>
