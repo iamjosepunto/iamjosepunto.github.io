@@ -59,10 +59,12 @@ const paginaDe = (plantilla: string, idioma: Idioma, fila: Fila) => {
   html = ponerMeta(html, "property", "og:url", url);
   html = ponerMeta(html, "property", "og:title", titulo);
   html = ponerMeta(html, "property", "og:description", descripcion);
+  html = ponerMeta(html, "property", "og:image", `${DOMINIO}/og-${idioma}.png`);
   html = ponerMeta(html, "property", "og:locale", OG_LOCALES[idioma]);
   html = ponerMeta(html, "property", "og:locale:alternate", OG_LOCALES[alterno]);
   html = ponerMeta(html, "name", "twitter:title", titulo);
   html = ponerMeta(html, "name", "twitter:description", descripcion);
+  html = ponerMeta(html, "name", "twitter:image", `${DOMINIO}/og-${idioma}.png`);
   html = ponerCanonica(html, url);
 
   // hreflang: le dice al buscador que son la misma pagina en dos idiomas.

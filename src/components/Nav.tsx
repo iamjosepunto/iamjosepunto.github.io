@@ -92,13 +92,13 @@ const Nav = () => {
       className="fixed top-0 left-0 right-0 z-50 backdrop-blur border-b border-slate-800"
       style={{ backgroundColor: "rgba(17, 29, 51, 0.8)" }}
     >
-      <nav className="max-w-full mx-auto px-6 h-16 flex items-center justify-between md:justify-center gap-5">
+      <nav className="max-w-full mx-auto px-6 h-16 flex items-center justify-between min-[1316px]:justify-center gap-5">
         <span className="font-bold text-2xl tracking-wide whitespace-nowrap shrink-0">
           <span className="text-yellow-400">Jose .</span>
         </span>
 
-        {/* Desktop */}
-        <ul className="hidden md:flex gap-4 lg:gap-5 text-cream whitespace-nowrap">
+        {/* Desktop: el menu entero necesita 1316px. Por debajo (tabletas y ventanas estrechas), el boton ☰ */}
+        <ul className="hidden min-[1316px]:flex gap-5 text-cream whitespace-nowrap">
           {links.map((l) => (
             <li key={l.id}>
               <NavLink id={l.id} label={l.label} />
@@ -106,8 +106,8 @@ const Nav = () => {
           ))}
         </ul>
 
-        {/* Desktop controls */}
-        <div className="hidden md:flex items-center gap-4">
+        {/* Idiomas: siempre a la vista menos en el movil, que los lleva dentro del menu */}
+        <div className="hidden md:flex ml-auto min-[1316px]:ml-0 items-center gap-4">
           <div className="text-base flex items-center">
             <a
               {...enlaceIdioma("en")}
@@ -137,25 +137,25 @@ const Nav = () => {
           </div>
         </div>
 
-        {/* Mobile hamburger */}
+        {/* Movil y tabletas */}
         <button
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-          className="md:hidden text-ivory text-3xl cursor-pointer"
+          className="min-[1316px]:hidden text-ivory text-3xl cursor-pointer"
           aria-label="Menu"
         >
           ☰
         </button>
       </nav>
 
-      {/* Mobile menu */}
+      {/* Menu del boton ☰ */}
       {mobileMenuOpen && (
-        <div className="md:hidden bg-slate-900 border-t border-slate-800">
+        <div className="min-[1316px]:hidden bg-slate-900 border-t border-slate-800">
           <div className="flex flex-col p-6 gap-6 text-cream">
             {links.map((l) => (
               <NavLink key={l.id} id={l.id} label={l.label} />
             ))}
 
-            <div className="pt-2 border-t border-slate-800 flex items-center">
+            <div className="pt-2 border-t border-slate-800 flex items-center md:hidden">
               <a
                 {...enlaceIdioma("en")}
                 className={
