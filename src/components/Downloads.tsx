@@ -1,7 +1,7 @@
 ﻿import { useTranslation } from "react-i18next";
 import CollapsibleSection from "./CollapsibleSection";
 
-const CV_FILE = "Summary_CV_Jose ._June_2026_En-Es.pdf";
+const CV_FILE = "Summary_CV_Jose ._December_2026_En-Es.pdf";
 
 const Downloads = () => {
   const { t } = useTranslation();
