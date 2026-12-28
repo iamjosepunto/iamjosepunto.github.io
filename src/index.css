@@ -1,16 +1,71 @@
 ﻿@import "tailwindcss";
 
 @theme {
-  --color-ivory: #E2E8F0;
-  --color-cream: #FAF3E0;
+  /* Fondo de la web y de la barra de arriba */
+  --color-fondo: #fff0b8;
+  --color-barra: rgb(255 226 130 / 0.94);
+  --color-celda: #ffe58f;
+
+  /* Texto normal */
+  --color-ivory: #1b2a4a;
+  --color-cream: #1b2a4a;
+
+  /* La web es clara: los tonos de Tailwind que usan los componentes se cambian aqui por
+     los suyos, para que todos los colores se decidan en un solo sitio.
+     titulo es el turquesa de las letras grandes, y yellow, el de las pequeñas y los marcos; slate, los textos secundarios, las rayas y las
+     tarjetas; blue y sky, los subtitulos y enlaces; green y red, los niveles */
+  --color-titulo: #08777a;
+  --color-yellow-300: #055457;
+  --color-yellow-400: #08777a;
+  --color-slate-100: #1b2a4a;
+  --color-slate-400: #46506a;
+  --color-slate-500: #4e5870;
+  --color-slate-600: #e0b84a;
+  --color-slate-700: #e6c25c;
+  --color-slate-800: #efd079;
+  --color-slate-900: #fffdf4;
+  --color-blue-400: #0b4fa8;
+  --color-blue-500: #1864c4;
+  --color-blue-600: #1864c4;
+  --color-sky-300: #0a5f86;
+  --color-sky-400: #0a5f86;
+  --color-green-400: #11692f;
+  --color-red-400: #b3161b;
+}
+
+/* Letras grandes: titulos, el nombre y sus flechas */
+h1,
+h2,
+h3,
+.text-2xl,
+.text-4xl,
+svg.text-yellow-400 {
+  --color-yellow-400: var(--color-titulo);
+}
+
+/* Rellenos: el mismo nombre de color, pero en un fondo y no en una letra */
+.bg-yellow-400,
+.hover\:bg-yellow-400 {
+  --color-yellow-400: #ffc61a;
+}
+.bg-slate-800 {
+  --color-slate-800: #ffe9a6;
+}
+.bg-ivory {
+  --color-ivory: #ffc61a;
+}
+.hover\:bg-slate-100 {
+  --color-slate-100: #ffd95c;
 }
 
 html {
+  color-scheme: light;
   scroll-behavior: smooth;
 }
 
 body {
   margin: 0;
+  background-color: var(--color-fondo);
 }
 
 /* En ordenador, la pagina de inicio (sin secciones abiertas) se ve sin barra vertical:
@@ -18,11 +73,19 @@ body {
    En ventanas aun mas bajas se sigue pudiendo bajar con la rueda del raton. */
 @media (min-width: 768px) {
   .fila-seccion {
-    padding-block: clamp(0px, calc((100vh - 928px) / 22 + 4px), 4px);
+    padding-block: clamp(0px, calc((100vh - 971px) / 24 + 4px), 4px);
   }
 
   html[data-inicio] {
     scrollbar-width: none;
+  }
+}
+
+/* En el movil, REDES SOCIALES cabe en una linea con las letras algo mas juntas */
+@media (max-width: 767px) {
+  #social h2 {
+    letter-spacing: -0.04em;
+    word-spacing: -0.08em;
   }
 }
 
@@ -36,7 +99,7 @@ body {
 }
 
 .blink-soft {
-  color: #86efac;
+  color: #11692f;
   animation: blinkSoft 2s ease-in-out infinite;
 }
 

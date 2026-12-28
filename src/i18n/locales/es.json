@@ -6,6 +6,7 @@
     "skills": "Habilidades",
     "about": "Acerca de",
     "github": "GitHub",
+    "social": "Redes sociales",
     "contact": "Contacto",
     "location": "Ubicación",
     "experience": "Experiencia",
@@ -1379,9 +1380,12 @@
     "subPersonales": "Proyectos personales",
     "subTerceros": "Proyectos para terceros"
   },
+  "social": {
+    "title": "📱 Redes sociales"
+  },
   "contact": {
     "title": "📬 Contacto",
-    "subtitle": "¿Hablamos? Puedes contactarme a través de estos canales.",
+    "subtitle": "¿Hablamos? Puedes escribirme a este email.",
     "email": "Email",
     "linkedin": "LinkedIn",
     "github": "GitHub",

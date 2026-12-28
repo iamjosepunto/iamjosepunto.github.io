@@ -1,11 +1,12 @@
 ﻿import { useTranslation } from "react-i18next";
 import { useState } from "react";
+import LanguageSwitcher from "./LanguageSwitcher";
 import { useAccordion } from "./AccordionContext";
 import { esClicNormal, rutaDe } from "../rutas";
 import type { Idioma } from "../rutas";
 
 const Nav = () => {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const { openId, idioma, toggle, cambiarIdioma } = useAccordion();
 
@@ -20,6 +21,13 @@ const Nav = () => {
       setMobileMenuOpen(false);
     },
   });
+
+  // Portada: cierra la seccion que este abierta y sube arriba del todo.
+  const irAPortada = () => {
+    if (openId) toggle(openId);
+    setMobileMenuOpen(false);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
 
   // Alterna la seccion: si esta cerrada la abre y la centra en pantalla; si esta
   // abierta la cierra. Al abrir, espera a que la animacion de expansion termine antes
@@ -67,7 +75,7 @@ const Nav = () => {
         e.preventDefault();
         goToSection(id);
       }}
-      className="hover:text-yellow-300 transition cursor-pointer"
+      className="block uppercase font-bold hover:text-yellow-300 transition cursor-pointer"
     >
       {label}
     </a>
@@ -84,57 +92,42 @@ const Nav = () => {
     { id: "lab", label: t("nav.lab") },
     { id: "downloads", label: t("nav.downloads") },
     { id: "location", label: t("nav.location") },
+    { id: "social", label: t("nav.social") },
     { id: "contact", label: t("nav.contact") },
   ];
 
   return (
     <header
       className="fixed top-0 left-0 right-0 z-50 backdrop-blur border-b border-slate-800"
-      style={{ backgroundColor: "rgba(17, 29, 51, 0.8)" }}
+      style={{ backgroundColor: "var(--color-barra)" }}
     >
       <nav className="max-w-full mx-auto px-6 h-16 flex items-center justify-between min-[1316px]:justify-center gap-5">
-        <span className="font-bold text-2xl tracking-wide whitespace-nowrap shrink-0">
+        {/* El nombre lleva a la portada */}
+        <a
+          href={rutaDe(idioma, null)}
+          onClick={(e) => {
+            if (!esClicNormal(e)) return;
+            e.preventDefault();
+            irAPortada();
+          }}
+          className="font-bold text-2xl tracking-wide whitespace-nowrap shrink-0 cursor-pointer min-[1316px]:-mr-3"
+        >
           <span className="text-yellow-400">Jose .</span>
-        </span>
+        </a>
 
-        {/* Desktop: el menu entero necesita 1316px. Por debajo (tabletas y ventanas estrechas), el boton ☰ */}
-        <ul className="hidden min-[1316px]:flex gap-5 text-cream whitespace-nowrap">
+        {/* Ordenador: una tabla de dos filas de seis, con las lineas en un tono apenas mas oscuro
+            que la barra. Por debajo de 1316px (tabletas y ventanas estrechas), el boton ☰ */}
+        <ul className="hidden min-[1316px]:grid grid-cols-[repeat(6,auto)] gap-px rounded-lg overflow-hidden border border-slate-700 bg-slate-700 text-xl leading-7 text-cream text-center whitespace-nowrap">
           {links.map((l) => (
-            <li key={l.id}>
+            <li key={l.id} className="px-2.5 min-[1400px]:px-3 bg-celda">
               <NavLink id={l.id} label={l.label} />
             </li>
           ))}
         </ul>
 
         {/* Idiomas: siempre a la vista menos en el movil, que los lleva dentro del menu */}
-        <div className="hidden md:flex ml-auto min-[1316px]:ml-0 items-center gap-4">
-          <div className="text-base flex items-center">
-            <a
-              {...enlaceIdioma("en")}
-              className={
-                i18n.language.startsWith("en")
-                  ? "text-yellow-400 font-bold cursor-pointer flex items-center gap-2"
-                  : "text-ivory hover:text-yellow-300 transition cursor-pointer flex items-center gap-2"
-              }
-            >
-              <img src="/Bandera_En.jpg" alt="EN" className="w-6 h-4 object-cover rounded-sm" />
-              EN
-            </a>
-
-            <span className="mx-2 text-ivory">|</span>
-
-            <a
-              {...enlaceIdioma("es")}
-              className={
-                i18n.language.startsWith("es")
-                  ? "text-yellow-400 font-bold cursor-pointer flex items-center gap-2"
-                  : "text-ivory hover:text-yellow-300 transition cursor-pointer flex items-center gap-2"
-              }
-            >
-              ES
-              <img src="/Bandera_Es.jpg" alt="ES" className="w-6 h-4 object-cover rounded-sm" />
-            </a>
-          </div>
+        <div className="hidden md:flex ml-auto min-[1316px]:ml-0 shrink-0 items-center gap-4">
+          <LanguageSwitcher actual={idioma} enlace={enlaceIdioma} />
         </div>
 
         {/* Movil y tabletas */}
@@ -155,30 +148,8 @@ const Nav = () => {
               <NavLink key={l.id} id={l.id} label={l.label} />
             ))}
 
-            <div className="pt-2 border-t border-slate-800 flex items-center md:hidden">
-              <a
-                {...enlaceIdioma("en")}
-                className={
-                  i18n.language.startsWith("en")
-                    ? "text-yellow-400 font-bold mr-4 flex items-center gap-2"
-                    : "text-ivory mr-4 flex items-center gap-2"
-                }
-              >
-                <img src="/Bandera_En.jpg" alt="EN" className="w-6 h-4 object-cover rounded-sm" />
-                EN
-              </a>
-
-              <a
-                {...enlaceIdioma("es")}
-                className={
-                  i18n.language.startsWith("es")
-                    ? "text-yellow-400 font-bold flex items-center gap-2"
-                    : "text-ivory flex items-center gap-2"
-                }
-              >
-                ES
-                <img src="/Bandera_Es.jpg" alt="ES" className="w-6 h-4 object-cover rounded-sm" />
-              </a>
+            <div className="pt-4 border-t border-slate-800 flex items-center md:hidden">
+              <LanguageSwitcher actual={idioma} enlace={enlaceIdioma} />
             </div>
           </div>
         </div>

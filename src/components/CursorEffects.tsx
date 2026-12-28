@@ -65,13 +65,13 @@ const CursorEffects = () => {
     // posible, asi que el cambio de silueta es instantaneo y solo el color se funde.
     const grow = () => {
       hovering = true;
-      arrow.style.fill = "#FAF3E0";
-      arrow.style.stroke = "#7dd3fc";
+      arrow.style.fill = "#ffc61a";
+      arrow.style.stroke = "#1b2a4a";
       path.setAttribute("d", FORMA_OVER);
     };
     const shrink = () => {
       hovering = false;
-      arrow.style.fill = "#FFFFFF";
+      arrow.style.fill = "#1b2a4a";
       arrow.style.stroke = "#FFFFFF";
       path.setAttribute("d", FORMA_REPOSO);
     };
@@ -129,7 +129,7 @@ const CursorEffects = () => {
         pointerEvents: "none",
         opacity: 0,
         zIndex: 9999,
-        fill: "#FFFFFF",
+        fill: "#1b2a4a",
         stroke: "#FFFFFF",
         transformOrigin: `${PUNTA_X}px ${PUNTA_Y}px`,
         transition: "opacity 0.2s ease, fill 0.15s ease, stroke 0.15s ease",

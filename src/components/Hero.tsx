@@ -11,14 +11,15 @@ const Hero = () => {
     >
       <div className="max-w-5xl mx-auto w-full">
 
-        {/* Roles (izquierda) + Foto (centro) + Nombre (derecha). Responsive: apilado en movil. */}
-        <div className="flex flex-col md:flex-row items-center justify-center gap-6 mb-2">
+        {/* Roles (izquierda) + Foto (centro) + Nombre (derecha). En el movil, la foto y el nombre
+            van en la misma fila y los roles debajo. */}
+        <div className="flex flex-wrap md:flex-nowrap items-center justify-center gap-x-4 gap-y-2 md:gap-6 mb-2">
           {/* Roles */}
           <motion.h2
             initial={{ opacity: 0, y: 25 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
-            className="order-3 md:order-1 text-xl md:text-2xl text-ivory leading-tight text-left"
+            className="order-3 md:order-1 w-full md:w-auto text-xl md:text-2xl text-ivory leading-tight text-left"
           >
             <div>
               <span className="text-yellow-400">•</span>{" "}

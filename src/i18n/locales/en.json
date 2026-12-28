@@ -6,6 +6,7 @@
     "skills": "Skills",
     "about": "About",
     "github": "GitHub",
+    "social": "Social media",
     "contact": "Contact",
     "location": "Location",
     "experience": "Experience",
@@ -1379,9 +1380,12 @@
     "subPersonales": "Personal projects",
     "subTerceros": "Projects for third parties"
   },
+  "social": {
+    "title": "📱 Social media"
+  },
   "contact": {
     "title": "📬 Contact",
-    "subtitle": "Let's talk? You can reach me through these channels.",
+    "subtitle": "Let's talk? You can write to me at this email.",
     "email": "Email",
     "linkedin": "LinkedIn",
     "github": "GitHub",

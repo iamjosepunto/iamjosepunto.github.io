@@ -99,12 +99,21 @@
     }
   },
   {
+    "id": "social",
+    "es": "redes-sociales",
+    "en": "social-media",
+    "descripcion": {
+      "es": "Mis perfiles públicos y redes sociales: LinkedIn, GitHub, repositorios de código, comunidades de desarrolladores y publicaciones.",
+      "en": "My public profiles and social media: LinkedIn, GitHub, code repositories, developer communities and publications."
+    }
+  },
+  {
     "id": "contact",
     "es": "contacto",
     "en": "contact",
     "descripcion": {
-      "es": "Formas de contacto: email, LinkedIn, GitHub, repositorios, comunidades de desarrolladores y perfiles públicos.",
-      "en": "Ways to contact me: email, LinkedIn, GitHub, repositories, developer communities and public profiles."
+      "es": "Cómo contactar conmigo, preferiblemente por email. Analista Programador .NET Senior Full Stack en Toledo, España.",
+      "en": "How to contact me, preferably by email. Senior Full Stack .NET Developer based in Toledo, Spain."
     }
   }
 ]
