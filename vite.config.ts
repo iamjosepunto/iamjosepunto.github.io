@@ -5,6 +5,7 @@ import tailwindcss from "@tailwindcss/vite";
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
+import { sitemapConFechas } from "./sitemap-fechas.ts";
 
 // Tiene que coincidir con DOMINIO de src/rutas.ts.
 const DOMINIO = "https://iamjosepunto.dev";
@@ -77,11 +78,15 @@ const paginaDe = (plantilla: string, idioma: Idioma, fila: Fila) => {
   return cambiar(html, /<\/head>/i, `  ${alternas}\n  </head>`);
 };
 
-const sitemap = () => {
-  const urls = IDIOMAS.flatMap((idioma) =>
-    TABLA.map((fila) => `  <url><loc>${urlDe(idioma, fila)}</loc></url>`)
+// Cada pagina, con la fecha del ultimo dia que cambio su contenido (sitemap-fechas.ts).
+const sitemapDe = (salida: string) => {
+  const paginas = IDIOMAS.flatMap((idioma) =>
+    TABLA.map((fila) => ({
+      url: urlDe(idioma, fila),
+      html: readFileSync(join(salida, idioma, fila[idioma], "index.html"), "utf8"),
+    }))
   );
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`;
+  return sitemapConFechas(RAIZ, salida, paginas);
 };
 
 type Pintar = (ruta: { idioma: Idioma; id: string | null }) => Promise<string>;
@@ -157,8 +162,9 @@ const prerenderizar = (): Plugin => ({
     );
 
     // sitemap.xml se mantiene porque ya estaba enviado a Google.
-    writeFileSync(join(salida, "sitemap-portfolio.xml"), sitemap(), "utf8");
-    writeFileSync(join(salida, "sitemap.xml"), sitemap(), "utf8");
+    const sitemap = sitemapDe(salida);
+    writeFileSync(join(salida, "sitemap-portfolio.xml"), sitemap, "utf8");
+    writeFileSync(join(salida, "sitemap.xml"), sitemap, "utf8");
   },
 });
 
